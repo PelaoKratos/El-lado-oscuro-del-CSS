@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>El lado oscuro del CSS</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <div class="brand">Dark<span>CSS</span></div>
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="index.html" class="active">Inicio</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-content">
+          <div class="hero-copy">
+            <p class="eyebrow">Diseño moderno</p>
+            <h1>El lado oscuro del CSS</h1>
+            <p class="lead">
+              Descubre cómo un esquema visual oscuro puede realzar contenido,
+              mejorar la legibilidad y aportar una experiencia premium.
+            </p>
+            <div class="hero-actions">
+              <a href="contacto.html" class="btn btn-primary">Contáctanos</a>
+              <a href="#features" class="btn btn-secondary">Ver más</a>
+            </div>
+          </div>
+
+          <div class="hero-card" aria-label="Tarjeta de ejemplo visual">
+            <div class="mini-window">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="code-block">
+              <span class="comment">/* estilo oscuro */</span>
+              <span class="selector">body</span> {<br />
+              <span class="prop">background</span>: <span class="value">#0f172a</span>;<br />
+              <span class="prop">color</span>: <span class="value">#e2e8f0</span>;<br />
+              <span class="prop">font-family</span>: <span class="value">'Segoe UI', sans-serif</span>;
+              }
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="features">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Características</p>
+            <h2>Estilo con personalidad</h2>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <div class="icon">01</div>
+              <h3>Contraste</h3>
+              <p>
+                Mejora la legibilidad y resalta textos, botones y llamadas a la
+                acción con tonos balanceados.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="icon">02</div>
+              <h3>Elegancia</h3>
+              <p>
+                Una paleta oscura transmite una imagen moderna, premium y muy
+                profesional.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="icon">03</div>
+              <h3>Usabilidad</h3>
+              <p>
+                Facilita la navegación y crea una experiencia visual consistente en
+                todo el sitio.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="showcase">
+        <div class="container showcase-grid">
+          <div class="showcase-copy">
+            <p class="eyebrow">Diseño centrado en el usuario</p>
+            <h2>Un sitio que se ve bien y funciona bien</h2>
+            <p>
+              El uso de fondos oscuros combinado con tipografías claras, bordes
+              sutiles y espacios bien definidos ayuda a comunicar calidad desde el
+              primer vistazo.
+            </p>
+          </div>
+
+          <div class="stats-panel">
+            <div>
+              <strong>24/7</strong>
+              <span>Presencia visual</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Estilo premium</span>
+            </div>
+            <div>
+              <strong>3</strong>
+              <span>Elementos clave</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 DarkCSS</p>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </footer>
+  </body>
+</html>

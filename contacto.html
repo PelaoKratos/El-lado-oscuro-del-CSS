@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto | El lado oscuro del CSS</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <div class="brand">Dark<span>CSS</span></div>
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="index.html">Inicio</a>
+          <a href="contacto.html" class="active">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="contact-page">
+      <section class="container contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow">Hablemos</p>
+          <h1>Contacto</h1>
+          <p>
+            Si quieres crear un proyecto visual con estilo, dejar un mensaje o
+            pedir presupuesto, estaremos encantados de ayudarte.
+          </p>
+          <ul class="contact-list">
+            <li>Email: hola@darkcss.dev</li>
+            <li>Teléfono: +34 600 123 456</li>
+            <li>Ciudad: Madrid</li>
+          </ul>
+        </div>
+
+        <form class="contact-form">
+          <div class="field-group">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" type="text" name="nombre" placeholder="Tu nombre" />
+          </div>
+
+          <div class="field-group">
+            <label for="email">Correo electrónico</label>
+            <input id="email" type="email" name="email" placeholder="tucorreo@ejemplo.com" />
+          </div>
+
+          <div class="field-group">
+            <label for="telefono">Teléfono</label>
+            <input id="telefono" type="tel" name="telefono" placeholder="Tu teléfono" />
+          </div>
+
+          <div class="field-group">
+            <label for="ciudad">Ciudad</label>
+            <input id="ciudad" type="text" name="ciudad" placeholder="Tu ciudad" />
+          </div>
+
+          <div class="field-group">
+            <label for="asunto">Asunto</label>
+            <input id="asunto" type="text" name="asunto" placeholder="¿De qué hablamos?" />
+          </div>
+
+          <div class="field-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí tu mensaje..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 DarkCSS</p>
+        <a href="index.html">Inicio</a>
+      </div>
+    </footer>
+  </body>
+</html>
